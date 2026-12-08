@@ -1,6 +1,10 @@
 
 # Sales Performance & Business Intelligence Dashboard
 
+## Live Dashboard
+
+[View Interactive Sales Dashboard](https://ahmedasfour-create.github.io/sales-performance-business-intelligence/Sales_Performance_Dashboard.html)
+
 ## Project Overview
 
 This project analyzes retail sales data to evaluate business performance,
